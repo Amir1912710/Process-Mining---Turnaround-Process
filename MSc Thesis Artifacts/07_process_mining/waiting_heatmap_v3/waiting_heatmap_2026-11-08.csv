@@ -1,0 +1,467 @@
+carrier_class,activity,hour_local,median_wait_min,n
+low,Refuelling Start,07,2.3,5
+low,Refuelling Start,08,2.07,5
+low,Refuelling Start,09,1.82,7
+low,Refuelling Start,10,2.1,3
+low,Refuelling Start,11,4.38,1
+low,Refuelling Start,12,2.15,9
+low,Refuelling Start,13,2.49,2
+low,Refuelling Start,14,2.42,10
+low,Refuelling Start,15,2.61,6
+low,Refuelling Start,16,3.15,5
+low,Refuelling Start,17,3.73,9
+low,Refuelling Start,18,1.78,5
+low,Refuelling Start,19,1.98,7
+low,Refuelling Start,20,1.96,8
+low,Refuelling Start,21,2.1,11
+low,Refuelling Start,22,2.49,12
+low,Refuelling Start,23,2.1,5
+low,Departure Planning Complete (assumed),07,2.65,5
+low,Departure Planning Complete (assumed),08,3.22,5
+low,Departure Planning Complete (assumed),09,4.0,7
+low,Departure Planning Complete (assumed),10,1.9,3
+low,Departure Planning Complete (assumed),11,0.62,1
+low,Departure Planning Complete (assumed),12,3.0,9
+low,Departure Planning Complete (assumed),13,5.08,4
+low,Departure Planning Complete (assumed),14,4.07,7
+low,Departure Planning Complete (assumed),15,1.85,7
+low,Departure Planning Complete (assumed),16,1.63,5
+low,Departure Planning Complete (assumed),17,2.65,8
+low,Departure Planning Complete (assumed),18,2.57,6
+low,Departure Planning Complete (assumed),19,5.12,6
+low,Departure Planning Complete (assumed),20,2.86,10
+low,Departure Planning Complete (assumed),21,1.55,9
+low,Departure Planning Complete (assumed),22,2.96,12
+low,Departure Planning Complete (assumed),23,1.49,6
+low,Baggage Unload Complete,07,4.88,5
+low,Baggage Unload Complete,08,2.02,5
+low,Baggage Unload Complete,09,0.27,7
+low,Baggage Unload Complete,10,8.62,3
+low,Baggage Unload Complete,11,1.3,1
+low,Baggage Unload Complete,12,2.5,9
+low,Baggage Unload Complete,13,1.55,3
+low,Baggage Unload Complete,14,4.3,7
+low,Baggage Unload Complete,15,4.78,7
+low,Baggage Unload Complete,16,3.47,5
+low,Baggage Unload Complete,17,3.2,9
+low,Baggage Unload Complete,18,2.88,6
+low,Baggage Unload Complete,19,3.93,6
+low,Baggage Unload Complete,20,3.7,10
+low,Baggage Unload Complete,21,2.97,7
+low,Baggage Unload Complete,22,2.33,14
+low,Baggage Unload Complete,23,1.75,5
+low,Deplaning Complete (Bus),07,2.1,1
+low,Deplaning Complete (Bus),08,1.86,2
+low,Deplaning Complete (Bus),09,7.53,3
+low,Deplaning Complete (Bus),10,2.02,1
+low,Deplaning Complete (Bus),12,1.03,5
+low,Deplaning Complete (Bus),13,2.98,1
+low,Deplaning Complete (Bus),14,2.12,2
+low,Deplaning Complete (Bus),15,1.35,2
+low,Deplaning Complete (Bus),16,2.47,5
+low,Deplaning Complete (Bus),17,1.77,5
+low,Deplaning Complete (Bus),18,2.58,1
+low,Deplaning Complete (Bus),19,2.97,2
+low,Deplaning Complete (Bus),20,1.25,3
+low,Deplaning Complete (Bus),21,0.28,1
+low,Deplaning Complete (Bus),22,2.95,6
+low,Deplaning Complete (Bus),23,0.37,2
+low,Potable Water Complete,08,3.83,5
+low,Potable Water Complete,09,2.1,4
+low,Potable Water Complete,10,0.18,1
+low,Potable Water Complete,11,0.15,1
+low,Potable Water Complete,12,2.77,8
+low,Potable Water Complete,13,3.71,2
+low,Potable Water Complete,14,0.88,2
+low,Potable Water Complete,15,2.33,4
+low,Potable Water Complete,16,2.4,5
+low,Potable Water Complete,17,2.7,4
+low,Potable Water Complete,18,2.56,2
+low,Potable Water Complete,19,5.16,2
+low,Potable Water Complete,20,2.92,6
+low,Potable Water Complete,21,1.33,3
+low,Potable Water Complete,22,3.12,7
+low,Potable Water Complete,23,4.87,5
+low,Catering Complete,08,0.95,3
+low,Catering Complete,09,0.42,1
+low,Catering Complete,10,2.83,1
+low,Catering Complete,12,2.47,2
+low,Catering Complete,14,3.65,1
+low,Catering Complete,15,1.44,2
+low,Catering Complete,16,2.37,1
+low,Catering Complete,17,1.15,5
+low,Catering Complete,18,5.64,2
+low,Catering Complete,19,0.82,3
+low,Catering Complete,20,0.94,2
+low,Catering Complete,21,3.75,4
+low,Catering Complete,22,2.37,6
+low,Catering Complete,23,4.18,1
+low,Refuelling Complete,07,4.58,3
+low,Refuelling Complete,08,1.7,5
+low,Refuelling Complete,09,3.25,8
+low,Refuelling Complete,10,3.42,3
+low,Refuelling Complete,11,5.42,2
+low,Refuelling Complete,12,3.08,8
+low,Refuelling Complete,13,2.1,2
+low,Refuelling Complete,14,5.9,9
+low,Refuelling Complete,15,1.98,7
+low,Refuelling Complete,16,3.75,5
+low,Refuelling Complete,17,5.29,8
+low,Refuelling Complete,18,4.27,7
+low,Refuelling Complete,19,5.62,6
+low,Refuelling Complete,20,1.02,7
+low,Refuelling Complete,21,5.7,11
+low,Refuelling Complete,22,2.8,11
+low,Refuelling Complete,23,3.8,7
+low,Cabin Cleaning Complete,07,8.08,5
+low,Cabin Cleaning Complete,08,3.27,4
+low,Cabin Cleaning Complete,09,7.79,6
+low,Cabin Cleaning Complete,10,2.03,5
+low,Cabin Cleaning Complete,11,2.2,1
+low,Cabin Cleaning Complete,12,2.58,8
+low,Cabin Cleaning Complete,13,2.26,4
+low,Cabin Cleaning Complete,14,3.67,7
+low,Cabin Cleaning Complete,15,5.56,6
+low,Cabin Cleaning Complete,16,3.16,6
+low,Cabin Cleaning Complete,17,1.8,9
+low,Cabin Cleaning Complete,18,1.55,6
+low,Cabin Cleaning Complete,19,2.21,6
+low,Cabin Cleaning Complete,20,2.33,7
+low,Cabin Cleaning Complete,21,1.06,10
+low,Cabin Cleaning Complete,22,2.88,12
+low,Cabin Cleaning Complete,23,4.22,7
+low,Lavatory Service Complete,08,8.62,3
+low,Lavatory Service Complete,09,1.12,3
+low,Lavatory Service Complete,10,3.23,4
+low,Lavatory Service Complete,12,3.95,6
+low,Lavatory Service Complete,13,6.47,3
+low,Lavatory Service Complete,14,3.8,3
+low,Lavatory Service Complete,15,1.27,4
+low,Lavatory Service Complete,16,3.28,5
+low,Lavatory Service Complete,17,3.47,5
+low,Lavatory Service Complete,18,2.54,2
+low,Lavatory Service Complete,19,3.5,2
+low,Lavatory Service Complete,20,1.53,3
+low,Lavatory Service Complete,21,4.29,6
+low,Lavatory Service Complete,22,2.59,4
+low,Lavatory Service Complete,23,3.7,8
+low,Hold Closed,07,2.17,1
+low,Hold Closed,08,4.03,6
+low,Hold Closed,09,2.77,7
+low,Hold Closed,10,4.53,5
+low,Hold Closed,11,6.03,1
+low,Hold Closed,12,2.28,8
+low,Hold Closed,13,2.28,3
+low,Hold Closed,14,4.38,7
+low,Hold Closed,15,1.67,7
+low,Hold Closed,16,2.27,7
+low,Hold Closed,17,2.52,9
+low,Hold Closed,18,5.1,5
+low,Hold Closed,19,1.23,7
+low,Hold Closed,20,5.27,7
+low,Hold Closed,21,2.92,7
+low,Hold Closed,22,2.94,12
+low,Hold Closed,23,4.12,10
+low,Boarding Complete,08,5.69,6
+low,Boarding Complete,09,6.24,4
+low,Boarding Complete,10,3.46,2
+low,Boarding Complete,11,2.6,2
+low,Boarding Complete,12,3.22,2
+low,Boarding Complete,13,2.63,2
+low,Boarding Complete,14,2.45,4
+low,Boarding Complete,15,6.18,5
+low,Boarding Complete,16,3.37,2
+low,Boarding Complete,17,2.07,5
+low,Boarding Complete,18,4.52,4
+low,Boarding Complete,19,1.43,5
+low,Boarding Complete,20,4.42,5
+low,Boarding Complete,21,1.38,4
+low,Boarding Complete,22,7.27,10
+low,Boarding Complete,23,2.35,5
+low,Boarding Complete (Bus),07,11.32,1
+low,Boarding Complete (Bus),09,12.63,3
+low,Boarding Complete (Bus),10,13.89,2
+low,Boarding Complete (Bus),11,22.08,1
+low,Boarding Complete (Bus),12,15.08,1
+low,Boarding Complete (Bus),13,20.38,5
+low,Boarding Complete (Bus),15,13.07,3
+low,Boarding Complete (Bus),16,21.13,5
+low,Boarding Complete (Bus),17,18.33,5
+low,Boarding Complete (Bus),18,21.38,1
+low,Boarding Complete (Bus),19,17.58,2
+low,Boarding Complete (Bus),20,22.12,2
+low,Boarding Complete (Bus),21,17.67,3
+low,Boarding Complete (Bus),22,3.98,3
+low,Boarding Complete (Bus),23,14.18,4
+low,Pushback Tug Attached,07,15.04,2
+low,Pushback Tug Attached,08,9.64,4
+low,Pushback Tug Attached,09,8.82,6
+low,Pushback Tug Attached,10,7.02,5
+low,Pushback Tug Attached,11,33.22,3
+low,Pushback Tug Attached,12,23.5,1
+low,Pushback Tug Attached,13,0.0,8
+low,Pushback Tug Attached,14,0.0,3
+low,Pushback Tug Attached,15,7.0,6
+low,Pushback Tug Attached,16,0.0,8
+low,Pushback Tug Attached,17,0.0,9
+low,Pushback Tug Attached,18,40.22,9
+low,Pushback Tug Attached,19,0.0,7
+low,Pushback Tug Attached,20,0.0,7
+low,Pushback Tug Attached,21,0.0,9
+low,Pushback Tug Attached,22,0.0,12
+low,Pushback Tug Attached,23,0.0,10
+low,Off Block (M15 · AOBT),07,4.9,1
+low,Off Block (M15 · AOBT),08,2.68,5
+low,Off Block (M15 · AOBT),09,1.3,5
+low,Off Block (M15 · AOBT),10,2.64,6
+low,Off Block (M15 · AOBT),11,0.88,3
+low,Off Block (M15 · AOBT),12,3.88,1
+low,Off Block (M15 · AOBT),13,2.5,7
+low,Off Block (M15 · AOBT),14,1.23,4
+low,Off Block (M15 · AOBT),15,3.43,6
+low,Off Block (M15 · AOBT),16,3.08,6
+low,Off Block (M15 · AOBT),17,2.8,9
+low,Off Block (M15 · AOBT),18,3.12,10
+low,Off Block (M15 · AOBT),19,2.28,7
+low,Off Block (M15 · AOBT),20,1.47,7
+low,Off Block (M15 · AOBT),21,2.43,9
+low,Off Block (M15 · AOBT),22,2.38,11
+low,Off Block (M15 · AOBT),23,2.22,11
+low,Off Block (M15 · AOBT),05+1,310.25,3
+full,Refuelling Start,07,5.43,3
+full,Refuelling Start,08,1.82,3
+full,Refuelling Start,09,2.35,11
+full,Refuelling Start,10,2.58,8
+full,Refuelling Start,11,2.07,7
+full,Refuelling Start,12,1.12,6
+full,Refuelling Start,13,2.15,11
+full,Refuelling Start,14,2.39,6
+full,Refuelling Start,15,2.35,5
+full,Refuelling Start,16,2.35,5
+full,Refuelling Start,17,2.07,5
+full,Refuelling Start,18,1.78,11
+full,Refuelling Start,19,0.77,8
+full,Refuelling Start,20,2.11,10
+full,Refuelling Start,21,2.32,10
+full,Refuelling Start,22,1.62,5
+full,Refuelling Start,23,1.72,5
+full,Departure Planning Complete (assumed),07,2.23,3
+full,Departure Planning Complete (assumed),08,4.0,4
+full,Departure Planning Complete (assumed),09,2.81,10
+full,Departure Planning Complete (assumed),10,0.48,8
+full,Departure Planning Complete (assumed),11,2.35,7
+full,Departure Planning Complete (assumed),12,2.52,5
+full,Departure Planning Complete (assumed),13,3.28,12
+full,Departure Planning Complete (assumed),14,2.89,6
+full,Departure Planning Complete (assumed),15,1.55,5
+full,Departure Planning Complete (assumed),16,0.27,5
+full,Departure Planning Complete (assumed),17,4.23,5
+full,Departure Planning Complete (assumed),18,0.88,8
+full,Departure Planning Complete (assumed),19,3.48,13
+full,Departure Planning Complete (assumed),20,3.78,8
+full,Departure Planning Complete (assumed),21,2.88,9
+full,Departure Planning Complete (assumed),22,1.95,6
+full,Departure Planning Complete (assumed),23,2.22,5
+full,Baggage Unload Complete,07,0.82,3
+full,Baggage Unload Complete,08,2.49,2
+full,Baggage Unload Complete,09,2.8,11
+full,Baggage Unload Complete,10,0.82,8
+full,Baggage Unload Complete,11,5.75,7
+full,Baggage Unload Complete,12,2.9,6
+full,Baggage Unload Complete,13,2.19,10
+full,Baggage Unload Complete,14,2.52,8
+full,Baggage Unload Complete,15,1.88,5
+full,Baggage Unload Complete,16,2.62,5
+full,Baggage Unload Complete,17,2.51,4
+full,Baggage Unload Complete,18,1.21,8
+full,Baggage Unload Complete,19,1.23,12
+full,Baggage Unload Complete,20,1.97,10
+full,Baggage Unload Complete,21,0.78,8
+full,Baggage Unload Complete,22,2.03,5
+full,Baggage Unload Complete,23,5.28,7
+full,Deplaning Complete (Bus),07,3.85,1
+full,Deplaning Complete (Bus),08,0.72,3
+full,Deplaning Complete (Bus),09,2.45,3
+full,Deplaning Complete (Bus),10,3.35,5
+full,Deplaning Complete (Bus),11,2.4,2
+full,Deplaning Complete (Bus),12,6.5,2
+full,Deplaning Complete (Bus),13,4.15,6
+full,Deplaning Complete (Bus),14,1.98,4
+full,Deplaning Complete (Bus),15,8.62,1
+full,Deplaning Complete (Bus),16,3.77,2
+full,Deplaning Complete (Bus),17,1.39,2
+full,Deplaning Complete (Bus),18,4.95,3
+full,Deplaning Complete (Bus),19,2.92,4
+full,Deplaning Complete (Bus),20,2.95,5
+full,Deplaning Complete (Bus),21,3.63,4
+full,Deplaning Complete (Bus),22,6.14,2
+full,Deplaning Complete (Bus),23,2.71,2
+full,Potable Water Complete,07,3.95,1
+full,Potable Water Complete,08,3.8,3
+full,Potable Water Complete,09,5.03,6
+full,Potable Water Complete,10,2.18,4
+full,Potable Water Complete,11,2.23,5
+full,Potable Water Complete,12,2.55,2
+full,Potable Water Complete,13,3.03,3
+full,Potable Water Complete,14,4.92,5
+full,Potable Water Complete,15,1.01,2
+full,Potable Water Complete,16,0.78,4
+full,Potable Water Complete,17,2.83,3
+full,Potable Water Complete,18,0.95,5
+full,Potable Water Complete,19,3.14,8
+full,Potable Water Complete,20,1.98,7
+full,Potable Water Complete,21,2.4,8
+full,Potable Water Complete,22,0.78,3
+full,Potable Water Complete,23,1.62,4
+full,Catering Complete,07,6.24,2
+full,Catering Complete,08,3.65,3
+full,Catering Complete,09,2.72,10
+full,Catering Complete,10,5.15,5
+full,Catering Complete,11,1.25,4
+full,Catering Complete,12,2.43,6
+full,Catering Complete,13,4.81,6
+full,Catering Complete,14,2.22,5
+full,Catering Complete,15,2.53,2
+full,Catering Complete,16,4.17,5
+full,Catering Complete,17,2.64,2
+full,Catering Complete,18,1.59,6
+full,Catering Complete,19,1.44,10
+full,Catering Complete,20,1.37,10
+full,Catering Complete,21,1.69,6
+full,Catering Complete,22,1.02,6
+full,Catering Complete,23,4.02,6
+full,Refuelling Complete,07,1.4,2
+full,Refuelling Complete,08,3.13,3
+full,Refuelling Complete,09,5.05,9
+full,Refuelling Complete,10,4.99,10
+full,Refuelling Complete,11,3.3,5
+full,Refuelling Complete,12,3.0,7
+full,Refuelling Complete,13,2.71,8
+full,Refuelling Complete,14,3.23,10
+full,Refuelling Complete,15,4.77,3
+full,Refuelling Complete,16,8.44,6
+full,Refuelling Complete,17,6.34,6
+full,Refuelling Complete,18,2.1,8
+full,Refuelling Complete,19,3.27,8
+full,Refuelling Complete,20,5.91,12
+full,Refuelling Complete,21,6.82,10
+full,Refuelling Complete,22,3.17,6
+full,Refuelling Complete,23,1.6,6
+full,Cabin Cleaning Complete,07,3.55,3
+full,Cabin Cleaning Complete,08,6.17,3
+full,Cabin Cleaning Complete,09,1.76,10
+full,Cabin Cleaning Complete,10,5.36,6
+full,Cabin Cleaning Complete,11,3.63,8
+full,Cabin Cleaning Complete,12,4.47,8
+full,Cabin Cleaning Complete,13,4.08,8
+full,Cabin Cleaning Complete,14,3.79,8
+full,Cabin Cleaning Complete,15,2.67,5
+full,Cabin Cleaning Complete,16,2.46,6
+full,Cabin Cleaning Complete,17,2.57,4
+full,Cabin Cleaning Complete,18,3.49,8
+full,Cabin Cleaning Complete,19,3.3,11
+full,Cabin Cleaning Complete,20,3.52,10
+full,Cabin Cleaning Complete,21,1.96,8
+full,Cabin Cleaning Complete,22,6.1,7
+full,Cabin Cleaning Complete,23,4.15,7
+full,Lavatory Service Complete,07,3.6,1
+full,Lavatory Service Complete,08,3.25,3
+full,Lavatory Service Complete,09,3.67,4
+full,Lavatory Service Complete,10,2.19,6
+full,Lavatory Service Complete,11,8.13,3
+full,Lavatory Service Complete,12,5.51,4
+full,Lavatory Service Complete,13,1.53,3
+full,Lavatory Service Complete,14,3.93,4
+full,Lavatory Service Complete,15,0.27,3
+full,Lavatory Service Complete,16,7.37,3
+full,Lavatory Service Complete,17,4.33,4
+full,Lavatory Service Complete,18,4.17,5
+full,Lavatory Service Complete,19,6.33,7
+full,Lavatory Service Complete,20,4.22,7
+full,Lavatory Service Complete,21,3.78,9
+full,Lavatory Service Complete,22,3.97,2
+full,Lavatory Service Complete,23,4.62,5
+full,Hold Closed,07,3.45,3
+full,Hold Closed,08,0.28,3
+full,Hold Closed,09,6.33,8
+full,Hold Closed,10,5.37,9
+full,Hold Closed,11,5.28,8
+full,Hold Closed,12,4.22,7
+full,Hold Closed,13,1.82,9
+full,Hold Closed,14,3.5,7
+full,Hold Closed,15,5.99,4
+full,Hold Closed,16,2.98,6
+full,Hold Closed,17,3.1,5
+full,Hold Closed,18,4.08,8
+full,Hold Closed,19,7.93,11
+full,Hold Closed,20,3.87,10
+full,Hold Closed,21,2.98,8
+full,Hold Closed,22,4.17,6
+full,Hold Closed,23,3.99,8
+full,Boarding Complete,07,14.73,1
+full,Boarding Complete,08,17.3,1
+full,Boarding Complete,09,7.82,3
+full,Boarding Complete,10,3.58,6
+full,Boarding Complete,11,8.43,5
+full,Boarding Complete,12,7.72,5
+full,Boarding Complete,13,5.55,5
+full,Boarding Complete,14,11.08,3
+full,Boarding Complete,15,8.15,1
+full,Boarding Complete,16,3.42,4
+full,Boarding Complete,17,2.64,4
+full,Boarding Complete,18,12.7,5
+full,Boarding Complete,19,5.2,6
+full,Boarding Complete,20,2.43,5
+full,Boarding Complete,21,9.44,4
+full,Boarding Complete,22,15.95,3
+full,Boarding Complete,23,9.4,7
+full,Boarding Complete (Bus),07,4.27,1
+full,Boarding Complete (Bus),08,15.9,3
+full,Boarding Complete (Bus),09,30.55,1
+full,Boarding Complete (Bus),10,24.7,4
+full,Boarding Complete (Bus),11,23.8,5
+full,Boarding Complete (Bus),12,25.02,3
+full,Boarding Complete (Bus),13,26.85,1
+full,Boarding Complete (Bus),14,27.77,6
+full,Boarding Complete (Bus),15,27.78,3
+full,Boarding Complete (Bus),16,33.95,1
+full,Boarding Complete (Bus),17,25.67,3
+full,Boarding Complete (Bus),18,21.15,1
+full,Boarding Complete (Bus),19,23.87,5
+full,Boarding Complete (Bus),20,24.88,3
+full,Boarding Complete (Bus),21,19.73,4
+full,Boarding Complete (Bus),22,21.07,5
+full,Boarding Complete (Bus),23,17.62,2
+full,Pushback Tug Attached,08,3.32,3
+full,Pushback Tug Attached,09,3.54,2
+full,Pushback Tug Attached,10,12.47,10
+full,Pushback Tug Attached,11,3.38,11
+full,Pushback Tug Attached,12,17.61,8
+full,Pushback Tug Attached,13,5.38,7
+full,Pushback Tug Attached,14,0.0,8
+full,Pushback Tug Attached,15,8.83,7
+full,Pushback Tug Attached,16,1.66,6
+full,Pushback Tug Attached,17,0.0,6
+full,Pushback Tug Attached,18,0.0,7
+full,Pushback Tug Attached,19,0.0,9
+full,Pushback Tug Attached,20,0.0,9
+full,Pushback Tug Attached,21,0.0,9
+full,Pushback Tug Attached,22,0.0,8
+full,Pushback Tug Attached,23,0.0,8
+full,Off Block (M15 · AOBT),08,3.19,2
+full,Off Block (M15 · AOBT),09,0.73,3
+full,Off Block (M15 · AOBT),10,3.08,9
+full,Off Block (M15 · AOBT),11,3.72,10
+full,Off Block (M15 · AOBT),12,4.05,7
+full,Off Block (M15 · AOBT),13,3.12,9
+full,Off Block (M15 · AOBT),14,2.12,7
+full,Off Block (M15 · AOBT),15,2.83,9
+full,Off Block (M15 · AOBT),16,2.22,5
+full,Off Block (M15 · AOBT),17,2.1,6
+full,Off Block (M15 · AOBT),18,2.67,5
+full,Off Block (M15 · AOBT),19,2.07,11
+full,Off Block (M15 · AOBT),20,2.62,8
+full,Off Block (M15 · AOBT),21,2.71,10
+full,Off Block (M15 · AOBT),22,2.13,8
+full,Off Block (M15 · AOBT),23,2.31,8
+full,Off Block (M15 · AOBT),05+1,310.35,3
