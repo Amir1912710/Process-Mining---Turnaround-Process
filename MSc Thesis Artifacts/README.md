@@ -81,7 +81,68 @@ Order of the main steps (all scripts are in `02_code/tools/`; each has a usage l
 5. Event logs and process mining: `export_msc_ocel.mjs`, `process_mining_v3.py`, `export_petri_nets_v3.py`.
 6. Baggage sensitivity (v4): `run_all_v4.py` runs the whole v4 chain.
 
-CPNsim does not expose seed control, so repeated simulation runs give new stochastic outcomes. The analysis scripts use fixed seeds. Sec. 6.3 of the thesis shows that the run-to-run variation is small (about ±0.5 min).
+CPNsim does not expose seed control, so repeated simulation runs give new stochastic outcomes. The analysis scripts use fixed seeds. Sec. 6.3 of the thesis shows that the run-to-run variation is small (at most ±1.7 min in the mean block duration).
+
+## Script options and parameters
+
+Chapter 5 of the thesis (Table "Parameters of the pipeline steps") lists the parameters behind the reported results. This section lists every command-line option of the scripts in `02_code/tools/` with its default value. Options not listed here are fixed constants at the top of each script.
+
+### Data collection and preparation
+
+| Script | Options (default) | Fixed parameters |
+|---|---|---|
+| `acdm_collect.py` | `--status` (show collector state), `--dry-run` (no request), `--repair-last-snapshot` (re-collect the last day) | Started daily at 00:15 Berlin time for the previous day; `itemsPerPage=100`; `filterAtot=0` (departed flights included); at most one attempt per hour; raw responses saved with SHA-256 hashes; needs an API key (not included) |
+| `acdm_probe.py` | `--date`, `--filter-atot {0,1}` (0), `--all-pages`, `--store-key-hex` | Diagnostic tool used to find the `filterAtot` problem |
+| `collect_ber_opensky.py` | `--start` (2026-10-01), `--end` (today), `--max-requests` (100), `--refresh` | Airport `EDDB`; one request per day and direction; waits for `Retry-After` (min. 60 s, otherwise 1 h); successful responses cached |
+| `build_ber_history.py` | – | Pairs each arrival with the next departure of the same ICAO24 address; short stay 15 min–6 h, long stay 6–24 h |
+| `link_acdm_opensky.py` | `--out` (`output/acdm_primary_20261119`) | Match window 30 min around ATOT; same normalized callsign; unique in both directions; timezone hypotheses UTC and Europe/Berlin |
+| `enrich_turnarounds.py` | – | Airline table and carrier classes (`AIRLINES`), business-aviation types excluded (`BIZ_TYPES`), aircraft type fallback A320, weather joined by hour of arrival |
+| `delay_drivers_early_warning.py` | – | Train 21 Feb–4 Mar, test 17–24 Apr; logistic regression (standardized, `class_weight='balanced'`, `max_iter=2000`); `HistGradientBoostingClassifier(max_depth=3, learning_rate=0.05, max_iter=300)`; permutation importance `n_repeats=20`; seed `20261120` |
+
+### Model building and simulation
+
+`build_msc_ocpn.py` exposes the following options on the command line; the studies call its `build()` function directly with the additional keyword arguments listed below.
+
+| Option / argument | Default | Meaning |
+|---|---|---|
+| `--date` | – | Operational day whose arrivals are inserted as initial marking |
+| `--limit` | – | Use only the first *n* arrivals (smoke tests) |
+| `--suffix`, `--out-dir` | – | Output file name and folder |
+| `--load-factor` | 0.85 | Passenger load factor |
+| `--cleaning-teams` | 9 | Number of cleaning teams |
+| `--hydrant-dispensers`, `--fuel-tankers` | 4, 4 | Fuel units |
+| `--service-scale` | 1.0 | Global factor on all service times (exploratory) |
+| `--timing` | `literature` | `literature` or `baseline`; the studies use `carrier` (carrier-specific times) |
+| `--curfew` | `inherited` | `inherited` (baseline, UTC), `none`, or `ber_local` (00:00–05:00 local) |
+| `--schedule` | `none` | `std` makes a ready aircraft wait for its STD |
+| `context` | `basic` | `enriched` uses airline, carrier class and aircraft type |
+| `weather` | `synthetic` | `observed` uses the hourly Open-Meteo weather |
+| `scale_low`, `scale_full` | 1.0, 1.0 | Calibration multipliers (result: 1.3 and 1.1) |
+| `leisure_profile` | `full` | Timing profile used for leisure carriers |
+| `stand_policy` | `any` | `lcc_remote` sends all low-cost flights to remote stands |
+| `buses`, `loaders` | baseline | Resource counts for the what-if study |
+| `board_scale` | 1.0 | Boarding factor (0.85 = 15 % faster) |
+| `utc_offset_hours` | 1 | Offset used for the local night restriction (November) |
+| `baggage` | `baseline` | `literature` uses `bag_sec` (sensitivity run v4) |
+
+| Script | Options (default) | Fixed parameters |
+|---|---|---|
+| `run_msc_ocpn.mjs` | `model.ocpn [maxSteps]` (50,000) | Runs one model headless with CPNsim 0.6.2 |
+| `run_controlled_ocpn.mjs` | `plan.json jobIndex` | Runs one job of a plan file; `max_steps` from the plan (60,000); validates the run |
+| `calibrate_v3.py` | – | Grid 0.7–1.3 in steps of 0.1 (49 combinations); calibration days 1 and 5 Nov, validation 8 Nov; loss = mean absolute difference of the 25th/50th/75th percentiles per carrier class with ≥ 10 linked turnarounds; 7 parallel jobs |
+| `run_v3_study.py` | `--out` (`study_v3`), `--workers` (6), `--smoke`, `--scenarios` (`original,literature,carrier`) | One run per day and scenario on all 41 days |
+| `run_whatif_v3.py` | – | Scenarios: reference, `fuel_6plus6`, `buses_12`, `loaders_24`, `boarding_minus15`, `lcc_remote_stands`; 7 parallel jobs; calibrated multipliers read from `calibration_results.json` |
+| `run_controlled_study.py`, `run_v22_study.py` | `--reps` (5 / 10), `--workers` (2 / 3), `--smoke` | Repeated runs of single days (run-to-run variability check) |
+
+### Event logs and process mining
+
+| Script | Usage | Fixed parameters |
+|---|---|---|
+| `export_msc_ocel.mjs` | `node export_msc_ocel.mjs <trace>` | Uses OCPN Studio's OCEL 2.0 export (`studio_ocel_export.ts`, run directly by Node.js 24) |
+| `process_mining_v3.py` | `python process_mining_v3.py <out_dir> <ocel.json> ...` | Flattening on `Turnaround`; OC-DFG on Turnaround and resources; OCPN on `Turnaround`, `Fueller`, `Bus`, `CleaningTeam`; inductive miner `noise_threshold=0.2` per carrier class; token-based replay |
+| `export_petri_nets_v3.py` | `python export_petri_nets_v3.py <out_dir> <ocel.json> ...` | Same settings as `process_mining_v3.py`, writes PNML |
+| `analyze_v3.py` | `python analyze_v3.py <study_dir> ...` | Paired daily contrasts with 95 % Student-t intervals |
+| `extract_ocpn_declarations.py` | `python extract_ocpn_declarations.py <out_dir> <model.ocpn> ...` | Readable extract of all functions and nets |
 
 Some scripts use absolute paths from the author's machine. Adjust the root path at the top of a script before running it.
 
