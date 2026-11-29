@@ -1,0 +1,980 @@
+{
+ "source": "BER_MSc_2026-11-01_calibrated.ocel.json",
+ "object_types": [
+  "Bus",
+  "CleaningTeam",
+  "Fueller",
+  "Turnaround"
+ ],
+ "nets": {
+  "Turnaround": {
+   "places": [
+    "p_10",
+    "p_11",
+    "p_14",
+    "p_15",
+    "p_16",
+    "p_17",
+    "p_18",
+    "p_19",
+    "p_20",
+    "p_21",
+    "p_22",
+    "p_23",
+    "p_3",
+    "p_4",
+    "p_7",
+    "p_8",
+    "sink",
+    "source"
+   ],
+   "transitions": [
+    {
+     "name": "5bfb75e5-d15d-46b3-b8f3-cb4e3316e011",
+     "label": "Line Up"
+    },
+    {
+     "name": "f136fb43-c35e-4425-b100-67efcb896c52",
+     "label": "Departure Planning Start (assumed)"
+    },
+    {
+     "name": "be1e6456-52fe-4c52-8cc3-9220d5af691a",
+     "label": "Lavatory Service Start"
+    },
+    {
+     "name": "51578db8-7806-4a83-8e06-67c2969bd95f",
+     "label": "Refuelling Complete"
+    },
+    {
+     "name": "b1740a9a-cfde-4359-81eb-c97061f335ab",
+     "label": "Acquire Arrival Runway"
+    },
+    {
+     "name": "5bc11f12-845c-487e-b01d-7a07d0116487",
+     "label": "Simulated Landing (proxy-fed)"
+    },
+    {
+     "name": "4102f8c8-bd60-478c-a6b5-f73ccb524a2c",
+     "label": "Vacate Runway"
+    },
+    {
+     "name": "aa3a8ebb-fac3-4390-841c-3a3a47b7c4bc",
+     "label": "Enter Apron"
+    },
+    {
+     "name": "fd84de39-9272-454f-a0d7-fc80bb09aec7",
+     "label": "Deplaning Complete"
+    },
+    {
+     "name": "7669b5c3-acba-4256-9f69-264a198e3a2a",
+     "label": "Dispatch Fuel Tanker"
+    },
+    {
+     "name": "00f86965-01b8-4184-bc38-eb221b97064e",
+     "label": "Boarding Start (M11 \u00b7 ASBT)"
+    },
+    {
+     "name": "78f01bbf-df09-4e98-bfd0-149fd87e08a2",
+     "label": "Pushback Tug Attached"
+    },
+    {
+     "name": "3c7fb45a-9065-43f3-aa54-3b8ddec9b483",
+     "label": "Start-Up Approved (M14 \u00b7 ASAT)"
+    },
+    {
+     "name": "94e7194f-af21-471f-a868-5b727a9db20b",
+     "label": "Boarding Complete"
+    },
+    {
+     "name": "70b8442e-cdd4-4ce7-99e4-11ddd75e88f3",
+     "label": "Connect Hydrant Dispenser"
+    },
+    {
+     "name": "94489da5-14ad-47c9-ad82-1a0c06cb06d7",
+     "label": "Potable Water Start"
+    },
+    {
+     "name": "ebc4485e-c9e6-4584-b41a-ecf85f6b3d1b",
+     "label": "Baggage Unload Complete"
+    },
+    {
+     "name": "fcd688db-091d-4717-bf15-8b524945fb7f",
+     "label": "Baggage Load Start"
+    },
+    {
+     "name": "d42fbf7f-2b40-48a8-8408-f53c66b78a34",
+     "label": "Departure Planning Complete (assumed)"
+    },
+    {
+     "name": "08483b74-b9d5-481b-8b22-834e31262d42",
+     "label": "Boarding Complete (Bus)"
+    },
+    {
+     "name": "0c3b49c4-0a9c-4251-a08f-9201ddfdca82",
+     "label": "Hold Closed"
+    },
+    {
+     "name": "b3d72905-7c92-425f-8ba1-b5dc5731cc13",
+     "label": "Start-Up Request (M13 \u00b7 ASRT)"
+    },
+    {
+     "name": "2906a39d-bead-4404-bfd3-b3dc25662ee8",
+     "label": "Off Block (M15 \u00b7 AOBT)"
+    },
+    {
+     "name": "fb2b17ae-523f-4f88-9c65-39a25d9d7f6b",
+     "label": "Take Off (M16 \u00b7 ATOT)"
+    },
+    {
+     "name": "0f68e140-2d6a-4493-af88-efbc76c769f6",
+     "label": "Cabin Cleaning Complete"
+    },
+    {
+     "name": "2c24f5b4-8ab2-407b-8c46-8a77ec44d9f3",
+     "label": "Aircraft Ready (M12 \u00b7 ARDT)"
+    },
+    {
+     "name": "e8950be2-7dfa-4754-927b-df2fd75022dd",
+     "label": "Start Ground Handling (M8 \u00b7 AGHT)"
+    },
+    {
+     "name": "e5f69673-9c28-4161-8f66-197956310006",
+     "label": "Baggage Unload Start"
+    },
+    {
+     "name": "4c949608-0e8e-462e-bfd0-968510d054c1",
+     "label": "Potable Water Complete"
+    },
+    {
+     "name": "fb0f4036-fac3-4342-ba2c-052c8979c0b8",
+     "label": "Lavatory Service Complete"
+    },
+    {
+     "name": "605152fc-ef6a-48d3-9f0f-609faa1ac0da",
+     "label": "Refuelling Start"
+    },
+    {
+     "name": "2da18bac-9219-4238-8285-1a79d9cd1581",
+     "label": "Cabin Cleaning Start"
+    },
+    {
+     "name": "3d542237-2c2a-44df-bb12-f108d319d612",
+     "label": "Doors Closed"
+    },
+    {
+     "name": "db722efc-9960-4846-ac27-ee464593eafc",
+     "label": "Deplaning Complete (Bus)"
+    },
+    {
+     "name": "e6f90f24-3073-4def-bf10-659f6144f759",
+     "label": "Pushback Complete"
+    },
+    {
+     "name": "skip_5",
+     "label": null
+    },
+    {
+     "name": "42a257af-4ecc-4208-ae8c-6603629b3988",
+     "label": "Boarding Start (M11 \u00b7 ASBT, Bus)"
+    },
+    {
+     "name": "0b6ac47c-bb05-45ce-a0d7-d9b2df6cdc40",
+     "label": "Enter Taxiway A"
+    },
+    {
+     "name": "c50b5067-3e0e-45c0-ae4d-525dbf7b4984",
+     "label": "In-Block (M7 \u00b7 AIBT)"
+    },
+    {
+     "name": "loop_4",
+     "label": null
+    },
+    {
+     "name": "de674fa1-6a8e-4759-b7a5-18f3e62868b6",
+     "label": "Catering Complete"
+    },
+    {
+     "name": "f18091ae-656e-4f7e-9d1f-eefac18b3030",
+     "label": "Deplaning Start (Apron Bus)"
+    },
+    {
+     "name": "e8baad36-fd78-4cfe-8fdc-e8cd6bdf26e6",
+     "label": "Deplaning Start (Airbridge)"
+    },
+    {
+     "name": "75979c2e-9a19-45b4-8821-5943ff2e16cf",
+     "label": "Catering Start"
+    },
+    {
+     "name": "cb80002f-0cc8-47bd-9757-eb4b5fbe3cf8",
+     "label": "Taxi Out"
+    }
+   ],
+   "arcs": [
+    {
+     "source": "p_15",
+     "target": "94e7194f-af21-471f-a868-5b727a9db20b"
+    },
+    {
+     "source": "ebc4485e-c9e6-4584-b41a-ecf85f6b3d1b",
+     "target": "p_16"
+    },
+    {
+     "source": "2c24f5b4-8ab2-407b-8c46-8a77ec44d9f3",
+     "target": "p_17"
+    },
+    {
+     "source": "5bc11f12-845c-487e-b01d-7a07d0116487",
+     "target": "p_4"
+    },
+    {
+     "source": "51578db8-7806-4a83-8e06-67c2969bd95f",
+     "target": "p_16"
+    },
+    {
+     "source": "p_15",
+     "target": "0c3b49c4-0a9c-4251-a08f-9201ddfdca82"
+    },
+    {
+     "source": "e8950be2-7dfa-4754-927b-df2fd75022dd",
+     "target": "p_14"
+    },
+    {
+     "source": "0f68e140-2d6a-4493-af88-efbc76c769f6",
+     "target": "p_16"
+    },
+    {
+     "source": "p_10",
+     "target": "c50b5067-3e0e-45c0-ae4d-525dbf7b4984"
+    },
+    {
+     "source": "p_15",
+     "target": "f136fb43-c35e-4425-b100-67efcb896c52"
+    },
+    {
+     "source": "fd84de39-9272-454f-a0d7-fc80bb09aec7",
+     "target": "p_16"
+    },
+    {
+     "source": "p_15",
+     "target": "3d542237-2c2a-44df-bb12-f108d319d612"
+    },
+    {
+     "source": "e6f90f24-3073-4def-bf10-659f6144f759",
+     "target": "p_22"
+    },
+    {
+     "source": "p_15",
+     "target": "fb0f4036-fac3-4342-ba2c-052c8979c0b8"
+    },
+    {
+     "source": "f18091ae-656e-4f7e-9d1f-eefac18b3030",
+     "target": "p_16"
+    },
+    {
+     "source": "b3d72905-7c92-425f-8ba1-b5dc5731cc13",
+     "target": "p_19"
+    },
+    {
+     "source": "p_15",
+     "target": "7669b5c3-acba-4256-9f69-264a198e3a2a"
+    },
+    {
+     "source": "p_16",
+     "target": "loop_4"
+    },
+    {
+     "source": "b1740a9a-cfde-4359-81eb-c97061f335ab",
+     "target": "p_3"
+    },
+    {
+     "source": "0b6ac47c-bb05-45ce-a0d7-d9b2df6cdc40",
+     "target": "p_8"
+    },
+    {
+     "source": "c50b5067-3e0e-45c0-ae4d-525dbf7b4984",
+     "target": "p_11"
+    },
+    {
+     "source": "be1e6456-52fe-4c52-8cc3-9220d5af691a",
+     "target": "p_16"
+    },
+    {
+     "source": "f136fb43-c35e-4425-b100-67efcb896c52",
+     "target": "p_16"
+    },
+    {
+     "source": "70b8442e-cdd4-4ce7-99e4-11ddd75e88f3",
+     "target": "p_16"
+    },
+    {
+     "source": "fb2b17ae-523f-4f88-9c65-39a25d9d7f6b",
+     "target": "sink"
+    },
+    {
+     "source": "p_14",
+     "target": "skip_5"
+    },
+    {
+     "source": "p_15",
+     "target": "75979c2e-9a19-45b4-8821-5943ff2e16cf"
+    },
+    {
+     "source": "p_15",
+     "target": "94489da5-14ad-47c9-ad82-1a0c06cb06d7"
+    },
+    {
+     "source": "fcd688db-091d-4717-bf15-8b524945fb7f",
+     "target": "p_16"
+    },
+    {
+     "source": "2906a39d-bead-4404-bfd3-b3dc25662ee8",
+     "target": "p_21"
+    },
+    {
+     "source": "p_4",
+     "target": "4102f8c8-bd60-478c-a6b5-f73ccb524a2c"
+    },
+    {
+     "source": "94e7194f-af21-471f-a868-5b727a9db20b",
+     "target": "p_16"
+    },
+    {
+     "source": "p_15",
+     "target": "2da18bac-9219-4238-8285-1a79d9cd1581"
+    },
+    {
+     "source": "p_17",
+     "target": "78f01bbf-df09-4e98-bfd0-149fd87e08a2"
+    },
+    {
+     "source": "p_15",
+     "target": "42a257af-4ecc-4208-ae8c-6603629b3988"
+    },
+    {
+     "source": "0c3b49c4-0a9c-4251-a08f-9201ddfdca82",
+     "target": "p_16"
+    },
+    {
+     "source": "p_15",
+     "target": "2c24f5b4-8ab2-407b-8c46-8a77ec44d9f3"
+    },
+    {
+     "source": "p_15",
+     "target": "db722efc-9960-4846-ac27-ee464593eafc"
+    },
+    {
+     "source": "p_8",
+     "target": "aa3a8ebb-fac3-4390-841c-3a3a47b7c4bc"
+    },
+    {
+     "source": "p_15",
+     "target": "de674fa1-6a8e-4759-b7a5-18f3e62868b6"
+    },
+    {
+     "source": "3d542237-2c2a-44df-bb12-f108d319d612",
+     "target": "p_16"
+    },
+    {
+     "source": "p_22",
+     "target": "cb80002f-0cc8-47bd-9757-eb4b5fbe3cf8"
+    },
+    {
+     "source": "p_15",
+     "target": "00f86965-01b8-4184-bc38-eb221b97064e"
+    },
+    {
+     "source": "aa3a8ebb-fac3-4390-841c-3a3a47b7c4bc",
+     "target": "p_10"
+    },
+    {
+     "source": "fb0f4036-fac3-4342-ba2c-052c8979c0b8",
+     "target": "p_16"
+    },
+    {
+     "source": "p_19",
+     "target": "3c7fb45a-9065-43f3-aa54-3b8ddec9b483"
+    },
+    {
+     "source": "p_15",
+     "target": "e5f69673-9c28-4161-8f66-197956310006"
+    },
+    {
+     "source": "7669b5c3-acba-4256-9f69-264a198e3a2a",
+     "target": "p_16"
+    },
+    {
+     "source": "loop_4",
+     "target": "p_14"
+    },
+    {
+     "source": "p_15",
+     "target": "08483b74-b9d5-481b-8b22-834e31262d42"
+    },
+    {
+     "source": "4102f8c8-bd60-478c-a6b5-f73ccb524a2c",
+     "target": "p_7"
+    },
+    {
+     "source": "75979c2e-9a19-45b4-8821-5943ff2e16cf",
+     "target": "p_16"
+    },
+    {
+     "source": "94489da5-14ad-47c9-ad82-1a0c06cb06d7",
+     "target": "p_16"
+    },
+    {
+     "source": "p_15",
+     "target": "d42fbf7f-2b40-48a8-8408-f53c66b78a34"
+    },
+    {
+     "source": "p_15",
+     "target": "4c949608-0e8e-462e-bfd0-968510d054c1"
+    },
+    {
+     "source": "2da18bac-9219-4238-8285-1a79d9cd1581",
+     "target": "p_16"
+    },
+    {
+     "source": "78f01bbf-df09-4e98-bfd0-149fd87e08a2",
+     "target": "p_18"
+    },
+    {
+     "source": "42a257af-4ecc-4208-ae8c-6603629b3988",
+     "target": "p_16"
+    },
+    {
+     "source": "p_8",
+     "target": "5bfb75e5-d15d-46b3-b8f3-cb4e3316e011"
+    },
+    {
+     "source": "p_15",
+     "target": "51578db8-7806-4a83-8e06-67c2969bd95f"
+    },
+    {
+     "source": "db722efc-9960-4846-ac27-ee464593eafc",
+     "target": "p_16"
+    },
+    {
+     "source": "5bfb75e5-d15d-46b3-b8f3-cb4e3316e011",
+     "target": "p_23"
+    },
+    {
+     "source": "de674fa1-6a8e-4759-b7a5-18f3e62868b6",
+     "target": "p_16"
+    },
+    {
+     "source": "p_7",
+     "target": "0b6ac47c-bb05-45ce-a0d7-d9b2df6cdc40"
+    },
+    {
+     "source": "p_15",
+     "target": "e8baad36-fd78-4cfe-8fdc-e8cd6bdf26e6"
+    },
+    {
+     "source": "source",
+     "target": "b1740a9a-cfde-4359-81eb-c97061f335ab"
+    },
+    {
+     "source": "p_15",
+     "target": "605152fc-ef6a-48d3-9f0f-609faa1ac0da"
+    },
+    {
+     "source": "00f86965-01b8-4184-bc38-eb221b97064e",
+     "target": "p_16"
+    },
+    {
+     "source": "3c7fb45a-9065-43f3-aa54-3b8ddec9b483",
+     "target": "p_20"
+    },
+    {
+     "source": "e5f69673-9c28-4161-8f66-197956310006",
+     "target": "p_16"
+    },
+    {
+     "source": "p_15",
+     "target": "ebc4485e-c9e6-4584-b41a-ecf85f6b3d1b"
+    },
+    {
+     "source": "p_11",
+     "target": "e8950be2-7dfa-4754-927b-df2fd75022dd"
+    },
+    {
+     "source": "08483b74-b9d5-481b-8b22-834e31262d42",
+     "target": "p_16"
+    },
+    {
+     "source": "cb80002f-0cc8-47bd-9757-eb4b5fbe3cf8",
+     "target": "p_7"
+    },
+    {
+     "source": "skip_5",
+     "target": "p_15"
+    },
+    {
+     "source": "p_15",
+     "target": "0f68e140-2d6a-4493-af88-efbc76c769f6"
+    },
+    {
+     "source": "p_15",
+     "target": "fd84de39-9272-454f-a0d7-fc80bb09aec7"
+    },
+    {
+     "source": "d42fbf7f-2b40-48a8-8408-f53c66b78a34",
+     "target": "p_16"
+    },
+    {
+     "source": "p_21",
+     "target": "e6f90f24-3073-4def-bf10-659f6144f759"
+    },
+    {
+     "source": "4c949608-0e8e-462e-bfd0-968510d054c1",
+     "target": "p_16"
+    },
+    {
+     "source": "p_15",
+     "target": "f18091ae-656e-4f7e-9d1f-eefac18b3030"
+    },
+    {
+     "source": "p_18",
+     "target": "b3d72905-7c92-425f-8ba1-b5dc5731cc13"
+    },
+    {
+     "source": "p_15",
+     "target": "be1e6456-52fe-4c52-8cc3-9220d5af691a"
+    },
+    {
+     "source": "p_3",
+     "target": "5bc11f12-845c-487e-b01d-7a07d0116487"
+    },
+    {
+     "source": "p_15",
+     "target": "70b8442e-cdd4-4ce7-99e4-11ddd75e88f3"
+    },
+    {
+     "source": "p_23",
+     "target": "fb2b17ae-523f-4f88-9c65-39a25d9d7f6b"
+    },
+    {
+     "source": "e8baad36-fd78-4cfe-8fdc-e8cd6bdf26e6",
+     "target": "p_16"
+    },
+    {
+     "source": "605152fc-ef6a-48d3-9f0f-609faa1ac0da",
+     "target": "p_16"
+    },
+    {
+     "source": "p_15",
+     "target": "fcd688db-091d-4717-bf15-8b524945fb7f"
+    },
+    {
+     "source": "p_20",
+     "target": "2906a39d-bead-4404-bfd3-b3dc25662ee8"
+    }
+   ],
+   "initial_marking": {
+    "source": 1
+   },
+   "final_marking": {
+    "sink": 1
+   }
+  },
+  "Bus": {
+   "places": [
+    "p_5",
+    "p_6",
+    "p_7",
+    "sink",
+    "source"
+   ],
+   "transitions": [
+    {
+     "name": "tau_1",
+     "label": null
+    },
+    {
+     "name": "loop_4",
+     "label": null
+    },
+    {
+     "name": "skip_5",
+     "label": null
+    },
+    {
+     "name": "51b428f2-2b74-46be-bd7a-a55bc56286bb",
+     "label": "Boarding Start (M11 \u00b7 ASBT, Bus)"
+    },
+    {
+     "name": "d565b863-e889-4970-bd5c-6f523da6c9c3",
+     "label": "Deplaning Start (Apron Bus)"
+    },
+    {
+     "name": "614e618a-81ce-41c6-8fc0-7868a74c0e51",
+     "label": "Deplaning Complete (Bus)"
+    },
+    {
+     "name": "ac0bd1c6-91f4-475e-aa12-745020f6d567",
+     "label": "Boarding Complete (Bus)"
+    },
+    {
+     "name": "skip_6",
+     "label": null
+    }
+   ],
+   "arcs": [
+    {
+     "source": "tau_1",
+     "target": "p_5"
+    },
+    {
+     "source": "p_5",
+     "target": "skip_5"
+    },
+    {
+     "source": "614e618a-81ce-41c6-8fc0-7868a74c0e51",
+     "target": "p_7"
+    },
+    {
+     "source": "skip_5",
+     "target": "p_6"
+    },
+    {
+     "source": "p_6",
+     "target": "ac0bd1c6-91f4-475e-aa12-745020f6d567"
+    },
+    {
+     "source": "ac0bd1c6-91f4-475e-aa12-745020f6d567",
+     "target": "p_7"
+    },
+    {
+     "source": "p_6",
+     "target": "51b428f2-2b74-46be-bd7a-a55bc56286bb"
+    },
+    {
+     "source": "p_6",
+     "target": "skip_6"
+    },
+    {
+     "source": "51b428f2-2b74-46be-bd7a-a55bc56286bb",
+     "target": "p_7"
+    },
+    {
+     "source": "p_6",
+     "target": "d565b863-e889-4970-bd5c-6f523da6c9c3"
+    },
+    {
+     "source": "p_7",
+     "target": "loop_4"
+    },
+    {
+     "source": "d565b863-e889-4970-bd5c-6f523da6c9c3",
+     "target": "p_7"
+    },
+    {
+     "source": "loop_4",
+     "target": "p_5"
+    },
+    {
+     "source": "source",
+     "target": "tau_1"
+    },
+    {
+     "source": "p_6",
+     "target": "614e618a-81ce-41c6-8fc0-7868a74c0e51"
+    },
+    {
+     "source": "skip_6",
+     "target": "sink"
+    }
+   ],
+   "initial_marking": {
+    "source": 1
+   },
+   "final_marking": {
+    "sink": 1
+   }
+  },
+  "CleaningTeam": {
+   "places": [
+    "p_5",
+    "p_6",
+    "p_7",
+    "sink",
+    "source"
+   ],
+   "transitions": [
+    {
+     "name": "tau_1",
+     "label": null
+    },
+    {
+     "name": "loop_4",
+     "label": null
+    },
+    {
+     "name": "skip_5",
+     "label": null
+    },
+    {
+     "name": "ea1420a8-90bc-4024-9960-635af0a7ed91",
+     "label": "Cabin Cleaning Start"
+    },
+    {
+     "name": "ab711e7c-dc2a-48e7-a6f7-7a757065f1c6",
+     "label": "Cabin Cleaning Complete"
+    },
+    {
+     "name": "skip_6",
+     "label": null
+    }
+   ],
+   "arcs": [
+    {
+     "source": "source",
+     "target": "tau_1"
+    },
+    {
+     "source": "tau_1",
+     "target": "p_5"
+    },
+    {
+     "source": "skip_5",
+     "target": "p_6"
+    },
+    {
+     "source": "p_6",
+     "target": "ea1420a8-90bc-4024-9960-635af0a7ed91"
+    },
+    {
+     "source": "p_6",
+     "target": "ab711e7c-dc2a-48e7-a6f7-7a757065f1c6"
+    },
+    {
+     "source": "p_6",
+     "target": "skip_6"
+    },
+    {
+     "source": "loop_4",
+     "target": "p_5"
+    },
+    {
+     "source": "p_5",
+     "target": "skip_5"
+    },
+    {
+     "source": "ea1420a8-90bc-4024-9960-635af0a7ed91",
+     "target": "p_7"
+    },
+    {
+     "source": "ab711e7c-dc2a-48e7-a6f7-7a757065f1c6",
+     "target": "p_7"
+    },
+    {
+     "source": "skip_6",
+     "target": "sink"
+    },
+    {
+     "source": "p_7",
+     "target": "loop_4"
+    }
+   ],
+   "initial_marking": {
+    "source": 1
+   },
+   "final_marking": {
+    "sink": 1
+   }
+  },
+  "Fueller": {
+   "places": [
+    "p_5",
+    "p_6",
+    "p_7",
+    "sink",
+    "source"
+   ],
+   "transitions": [
+    {
+     "name": "skip_6",
+     "label": null
+    },
+    {
+     "name": "tau_1",
+     "label": null
+    },
+    {
+     "name": "loop_4",
+     "label": null
+    },
+    {
+     "name": "skip_5",
+     "label": null
+    },
+    {
+     "name": "812a0389-078b-428b-a847-c966331a505d",
+     "label": "Refuelling Complete"
+    },
+    {
+     "name": "2c945a76-a546-4cfd-b7af-41e4bd4e45cc",
+     "label": "Tanker Reload at Depot"
+    },
+    {
+     "name": "67bf805a-28b9-4514-a8dc-188de7be96d4",
+     "label": "Refuelling Start"
+    },
+    {
+     "name": "856fa8f7-b06c-4cbf-8613-90c4e17d1527",
+     "label": "Dispatch Fuel Tanker"
+    },
+    {
+     "name": "61b583ca-7984-4eb0-9b01-f895d9ee7471",
+     "label": "Connect Hydrant Dispenser"
+    }
+   ],
+   "arcs": [
+    {
+     "source": "p_6",
+     "target": "812a0389-078b-428b-a847-c966331a505d"
+    },
+    {
+     "source": "p_6",
+     "target": "61b583ca-7984-4eb0-9b01-f895d9ee7471"
+    },
+    {
+     "source": "812a0389-078b-428b-a847-c966331a505d",
+     "target": "p_7"
+    },
+    {
+     "source": "61b583ca-7984-4eb0-9b01-f895d9ee7471",
+     "target": "p_7"
+    },
+    {
+     "source": "p_6",
+     "target": "2c945a76-a546-4cfd-b7af-41e4bd4e45cc"
+    },
+    {
+     "source": "p_6",
+     "target": "skip_6"
+    },
+    {
+     "source": "2c945a76-a546-4cfd-b7af-41e4bd4e45cc",
+     "target": "p_7"
+    },
+    {
+     "source": "source",
+     "target": "tau_1"
+    },
+    {
+     "source": "p_6",
+     "target": "67bf805a-28b9-4514-a8dc-188de7be96d4"
+    },
+    {
+     "source": "p_7",
+     "target": "loop_4"
+    },
+    {
+     "source": "p_5",
+     "target": "skip_5"
+    },
+    {
+     "source": "67bf805a-28b9-4514-a8dc-188de7be96d4",
+     "target": "p_7"
+    },
+    {
+     "source": "loop_4",
+     "target": "p_5"
+    },
+    {
+     "source": "skip_5",
+     "target": "p_6"
+    },
+    {
+     "source": "p_6",
+     "target": "856fa8f7-b06c-4cbf-8613-90c4e17d1527"
+    },
+    {
+     "source": "tau_1",
+     "target": "p_5"
+    },
+    {
+     "source": "skip_6",
+     "target": "sink"
+    },
+    {
+     "source": "856fa8f7-b06c-4cbf-8613-90c4e17d1527",
+     "target": "p_7"
+    }
+   ],
+   "initial_marking": {
+    "source": 1
+   },
+   "final_marking": {
+    "sink": 1
+   }
+  }
+ },
+ "double_arcs_on_activity": {
+  "Turnaround": {
+   "Acquire Arrival Runway": false,
+   "Aircraft Ready (M12 \u00b7 ARDT)": false,
+   "Baggage Load Start": false,
+   "Baggage Unload Complete": false,
+   "Baggage Unload Start": false,
+   "Boarding Complete": false,
+   "Boarding Complete (Bus)": false,
+   "Boarding Start (M11 \u00b7 ASBT)": false,
+   "Boarding Start (M11 \u00b7 ASBT, Bus)": false,
+   "Cabin Cleaning Complete": false,
+   "Cabin Cleaning Start": false,
+   "Catering Complete": false,
+   "Catering Start": false,
+   "Connect Hydrant Dispenser": false,
+   "Departure Planning Complete (assumed)": false,
+   "Departure Planning Start (assumed)": false,
+   "Deplaning Complete": false,
+   "Deplaning Complete (Bus)": false,
+   "Deplaning Start (Airbridge)": false,
+   "Deplaning Start (Apron Bus)": false,
+   "Dispatch Fuel Tanker": false,
+   "Doors Closed": false,
+   "Enter Apron": false,
+   "Enter Taxiway A": false,
+   "Hold Closed": false,
+   "In-Block (M7 \u00b7 AIBT)": false,
+   "Lavatory Service Complete": false,
+   "Lavatory Service Start": false,
+   "Line Up": false,
+   "Off Block (M15 \u00b7 AOBT)": false,
+   "Potable Water Complete": false,
+   "Potable Water Start": false,
+   "Pushback Complete": false,
+   "Pushback Tug Attached": false,
+   "Refuelling Complete": false,
+   "Refuelling Start": false,
+   "Simulated Landing (proxy-fed)": false,
+   "Start Ground Handling (M8 \u00b7 AGHT)": false,
+   "Start-Up Approved (M14 \u00b7 ASAT)": false,
+   "Start-Up Request (M13 \u00b7 ASRT)": false,
+   "Take Off (M16 \u00b7 ATOT)": false,
+   "Taxi Out": false,
+   "Vacate Runway": false
+  },
+  "Bus": {
+   "Boarding Complete (Bus)": false,
+   "Boarding Start (M11 \u00b7 ASBT, Bus)": false,
+   "Deplaning Complete (Bus)": false,
+   "Deplaning Start (Apron Bus)": false
+  },
+  "CleaningTeam": {
+   "Cabin Cleaning Complete": false,
+   "Cabin Cleaning Start": false
+  },
+  "Fueller": {
+   "Connect Hydrant Dispenser": false,
+   "Dispatch Fuel Tanker": false,
+   "Refuelling Complete": false,
+   "Refuelling Start": false,
+   "Tanker Reload at Depot": false
+  }
+ }
+}
