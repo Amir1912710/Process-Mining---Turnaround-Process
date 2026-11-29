@@ -103,8 +103,8 @@ cmap.set_bad('#f3f3f3')
 CAP = 15.0
 
 plt.rcParams.update({'font.family': 'serif', 'font.size': 7})
-fig, axes = plt.subplots(1, 2, figsize=(8.0, 0.24 * len(cand) + 1.1), sharey=True,
-                         gridspec_kw={'wspace': 0.04})
+fig, axes = plt.subplots(2, 1, figsize=(6.3, 2 * 0.2 * len(cand) + 1.3), sharex=True,
+                         gridspec_kw={'hspace': 0.3})
 for ax, (c, title) in zip(axes, classes):
     g = grids[c]
     im = ax.imshow(np.clip(g, 0, CAP), cmap=cmap, vmin=0, vmax=CAP, aspect='auto')
@@ -116,19 +116,20 @@ for ax, (c, title) in zip(axes, classes):
             txt = f'{v:.0f}' if v >= 10 else f'{v:.1f}'
             if v > 99:
                 txt = f'{v/60:.0f}h'
-            ax.text(j, i, txt, ha='center', va='center', fontsize=4.6,
+            ax.text(j, i, txt, ha='center', va='center', fontsize=5.6,
                     color='white' if v > CAP * 0.55 else '#1a1a1a')
-    ax.set_xticks(range(len(hours)), labels, fontsize=5.5, rotation=90)
-    ax.set_xlabel('Hour of day (local time)')
-    ax.set_title(f'{title} turnarounds', fontsize=8)
+    ax.set_xticks(range(len(hours)), labels, fontsize=6.5)
+    ax.set_yticks(range(len(cand)), cand, fontsize=6.5)
+    ax.set_title(f'{title} turnarounds', fontsize=8, loc='left')
     ax.set_xticks(np.arange(-.5, len(hours)), minor=True)
     ax.set_yticks(np.arange(-.5, len(cand)), minor=True)
     ax.grid(which='minor', color='white', linewidth=1.2)
     ax.tick_params(which='minor', length=0)
     for s in ax.spines.values():
         s.set_visible(False)
-axes[0].set_yticks(range(len(cand)), cand, fontsize=6.5)
-cb = fig.colorbar(im, ax=axes, fraction=0.025, pad=0.01)
+axes[1].set_xlabel('Hour of day (local time)')
+axes[0].tick_params(labelbottom=True)
+cb = fig.colorbar(im, ax=axes, fraction=0.03, pad=0.015)
 cb.set_label(f'Median time since the previous event (min; scale capped at {CAP:.0f})', fontsize=6)
 cb.ax.tick_params(labelsize=5.5)
 cb.outline.set_visible(False)
