@@ -1,0 +1,11 @@
+# Python 3.14 environment used for the thesis analyses
+numpy==2.3.4
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.7.2
+pm4py==2.7.19.1
+matplotlib==3.10.7
+# only for the presentation/report helper scripts
+reportlab==5.1.2
+pypdf
+# Simulation runtime (Node.js 24): npm install @rwth-pads/cpnsim@0.6.2
