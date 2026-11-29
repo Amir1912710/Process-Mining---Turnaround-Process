@@ -1,0 +1,25 @@
+[
+  {
+    "date": "2026-11-01",
+    "scenario": "carrier",
+    "replication": 1,
+    "model": "C:\\Users\\amira\\Documents\\ChatGPT\\Thesis Project\\output\\study_v4_smoke\\models\\BER_MSc_2026-11-01_carrier.ocpn",
+    "output": "C:\\Users\\amira\\Documents\\ChatGPT\\Thesis Project\\output\\study_v4_smoke\\runs\\2026-11-01_carrier",
+    "model_sha256": "6ec4e4a46bb92e663f87c78606b6bb2b871180339aa22baec45a6fb1f868f944",
+    "runtime": "cpnsim 0.6.2",
+    "steps": 586,
+    "cases": 12,
+    "complete": true,
+    "elapsed_seconds": 0.6068922,
+    "mean_block_min": 94.28888888888889,
+    "median_block_min": 100.10833333333333,
+    "p90_block_min": 133.98666666666668,
+    "mean_fuel_wait_min": 0,
+    "p90_fuel_wait_min": 0,
+    "mean_clean_wait_min": 0,
+    "mean_tug_wait_min": 37.300000000000004,
+    "long_approval_cases": 0,
+    "long_preboard_cases": 0,
+    "cabin_last_share": 0.9166666666666666
+  }
+]
