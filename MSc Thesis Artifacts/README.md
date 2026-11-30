@@ -78,7 +78,7 @@ Order of the main steps (all scripts are in `02_code/tools/`; each has a usage l
 2. Empirical analyses: `02_code/analysis/new_empirical_analyses.py`, `febapr_propagation.py`, `delay_drivers_early_warning.py`.
 3. Models: `build_msc_ocpn.py` builds every `.ocpn` from the baseline model and the prepared data.
 4. Simulation studies: `calibrate_v3.py`, `validate_new_days.py`, `validate_nov8_refs.py`, `run_v3_study.py` + `analyze_v3.py`, `run_whatif_v3.py` + `analyze_whatif_v3.py`, `run_controlled_study.py`, `run_v22_study.py` (these call `run_msc_ocpn.mjs` / `run_controlled_ocpn.mjs`).
-5. Event logs and process mining: `export_msc_ocel.mjs`, `process_mining_v3.py`, `export_petri_nets_v3.py`.
+5. Event logs and process mining: `export_msc_ocel.mjs`, `process_mining_v3.py`, `export_petri_nets_v3.py`. The waiting-time heatmap (Fig. 6.5) comes from `waiting_heatmap.py`; `promenade_waiting_heatmap.py` makes the same figure inside a Promenade Python notebook.
 6. Baggage sensitivity (v4): `run_all_v4.py` runs the whole v4 chain.
 
 CPNsim does not expose seed control, so repeated simulation runs give new stochastic outcomes. The analysis scripts use fixed seeds. Sec. 6.3 of the thesis shows that the run-to-run variation is small (at most ±1.7 min in the mean block duration).
