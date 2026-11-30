@@ -153,3 +153,12 @@ Some scripts use absolute paths from the author's machine. Adjust the root path 
 - Weather: [Open-Meteo](https://open-meteo.com/) historical archive (ERA5, Copernicus).
 
 The data are shared for research reproducibility. Using the source data remains subject to the terms of each provider. No API credentials are included.
+
+## License
+
+The code and documents written by Amir Abdelsayed are released under the MIT License (see `LICENSE` at the repository root). The license does not cover the following, which keep their own licenses and terms:
+
+- `09_third_party/`: works by István Koren, Elisabeth Tkacenko and the authors of the passenger-satisfaction papers.
+- `08_references/open_access_pdfs/`: papers under the Creative Commons licenses stated in each file.
+- Data from the providers listed under "Data sources and terms", in particular the A-CDM data of Flughafen Berlin Brandenburg GmbH.
+- Datasets from other sources in the `DS Lab1` and `DS Lab2` folders (for example the Kaggle 2015 flight-delay data, OpenFlights, OurAirports and OpenSky extracts).
